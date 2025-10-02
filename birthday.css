@@ -1,0 +1,19 @@
+body {
+    background: linear-gradient(to left, #00AEEF, #002868, #FF0000);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+
+.Birthday {
+    color: whitesmoke
+}
+
+.results {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: whitesmoke;
+}
